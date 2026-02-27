@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: command-center
+    runtime: node
+    buildCommand: npm install
+    startCommand: node lib/server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DASHBOARD_TOKEN
+        sync: false
